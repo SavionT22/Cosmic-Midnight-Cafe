@@ -1,0 +1,141 @@
+/* Universal selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Main website styling */
+body {
+    background-color: #101028;
+    background-image: url("images/galaxy.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 3%;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #242447;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+nav a {
+    color: lightblue;
+    text-decoration: none;
+    display: inline-block;
+    margin: 5px 10px;
+}
+
+nav a:hover {
+    color: violet;
+}
+
+/* Main content */
+main {
+    background-color: rgba(16, 16, 40, 0.9);
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* Headings */
+h1 {
+    color: violet;
+}
+
+h2 {
+    color: lightblue;
+}
+
+/* Highlighted text */
+.highlight {
+    color: violet;
+}
+
+/* Featured specials */
+.featured-special {
+    border: 2px solid purple;
+    padding: 15px;
+    margin: 20px 0;
+    background-color: #242447;
+    border-radius: 8px;
+}
+
+/* Tables */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid white;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #242447;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* Links */
+a {
+    color: lightblue;
+}
+
+/* Forms */
+form {
+    background-color: #242447;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+input, select, textarea {
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    font-size: 16px;
+    max-width: 100%;
+}
+
+/* Buttons */
+button {
+    background-color: purple;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: darkviolet;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #242447;
+    padding: 15px;
+    margin-top: 25px;
+    border-radius: 8px;
+}

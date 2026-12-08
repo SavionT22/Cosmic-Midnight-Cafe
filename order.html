@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Savion Tyler">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cosmic Midnight Café | Order Online</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Order Online</h1>
+        <p>Prepare your next cosmic meal!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Cosmic Menu</a>
+        <a href="specials.html">Specials</a>
+        <a href="order.html">Order Online</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="credits.html">Credits</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Create Your Cosmic Order</h2>
+
+            <p>
+                Select your favorite menu item, choose your
+                quantity, and calculate your order total.
+            </p>
+
+            <p>This is a demonstration ordering system.</p>
+        </section>
+
+        <form id="orderForm">
+
+            <label for="customerName">Customer Name:</label>
+            <br>
+
+            <input type="text" id="customerName"
+                   placeholder="Enter your name" required>
+
+            <br><br>
+
+            <label for="menuItem">Select a Menu Item:</label>
+            <br>
+
+            <select id="menuItem" required>
+
+                <option value="">Choose an item</option>
+
+                <optgroup label="Cosmic Beverages">
+                    <option value="3.50">Galactic Latte - $3.50 (Special)</option>
+                    <option value="5.00">Nebula Mocha - $5.00</option>
+                    <option value="3.75">Solar Flare Lemonade - $3.75</option>
+                    <option value="4.00">Midnight Hot Chocolate - $4.00</option>
+                </optgroup>
+
+                <optgroup label="Interstellar Meals">
+                    <option value="6.50">Super Nova Sandwich - $6.50</option>
+                    <option value="8.50">Meteor Burger - $8.50</option>
+                    <option value="7.25">Orbit Chicken Wrap - $7.25</option>
+                    <option value="3.50">Rocket Fries - $3.50</option>
+                </optgroup>
+
+                <optgroup label="Cosmic Desserts">
+                    <option value="5.50">Moonlight Cheesecake - $5.50</option>
+                    <option value="3.50">Black Hole Brownie - $3.50</option>
+                    <option value="2.50">Stardust Cookies - $2.50</option>
+                </optgroup>
+
+                <optgroup label="Cosmic Specials">
+                    <option value="11.00">Super Nova Combo - $11.00</option>
+                    <option value="13.00">Meteor Meal Deal - $13.00</option>
+                    <option value="6.00">Midnight Dessert Combo - $6.00</option>
+                </optgroup>
+
+            </select>
+
+            <br><br>
+
+            <label for="quantity">Quantity:</label>
+            <br>
+
+            <input type="number" id="quantity"
+                   min="1" max="20" value="1" required>
+
+            <br><br>
+
+            <p><strong>Order Type:</strong></p>
+
+            <input type="radio" id="pickup"
+                   name="orderType" value="Pickup" checked>
+
+            <label for="pickup">Pickup</label>
+
+            <br>
+
+            <input type="radio" id="dineIn"
+                   name="orderType" value="Dine-In">
+
+            <label for="dineIn">Dine-In</label>
+
+            <br><br>
+
+            <label for="instructions">Special Instructions:</label>
+            <br>
+
+            <textarea id="instructions" rows="4" cols="40"
+                      placeholder="Enter any special requests"></textarea>
+
+            <br><br>
+
+            <button type="submit">Calculate Order</button>
+
+            <button type="reset">Reset Order</button>
+
+        </form>
+
+        <section class="featured-special">
+
+            <h2>Order Summary</h2>
+
+            <div id="orderResult" aria-live="polite">
+                Your order summary will appear here.
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cosmic Midnight Café</p>
+        <p>Designed by Savion Tyler</p>
+    </footer>
+
+</body>
+</html>
